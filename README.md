@@ -21,3 +21,10 @@ run the cells in order and upload a flower photo.
 - Knows only 5 flower types; any other photo is forced into one of them
 - One sunflower photo was predicted as dandelion with 89.9% confidence,
   so high confidence does not guarantee a correct answer
+
+  ## Test images
+| Image | Prediction | Confidence |
+|---|---|---|
+| sunflower1.jpg | sunflowers | 99% |
+
+Sample photos are in the `test_images` folder.
